@@ -543,6 +543,38 @@
     height: 350px;
   }
 
+  .boutique-film {
+    padding: 6px;
+    border-radius: 16px;
+  }
+
+  .boutique-film-screen {
+    aspect-ratio: 4 / 3;
+    border-radius: 11px;
+  }
+
+  .boutique-film-caption {
+    gap: 10px;
+    padding: 40px 15px 20px;
+  }
+
+  .boutique-film-play {
+    width: 36px;
+    height: 36px;
+  }
+
+  .boutique-film-caption strong {
+    font-size: 14px;
+  }
+
+  .boutique-film-caption small {
+    font-size: 12px;
+  }
+
+  .boutique-film-mark {
+    font-size: 8px;
+  }
+
   .benefits-image::before {
     right: -6px;
     border-radius: 135px 135px 18px 18px;
