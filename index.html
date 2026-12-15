@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174d38">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <meta name="description" content="Découvrez La Boutique Bio Santé à Abidjan : produits naturels, bien-être et soins du quotidien, à découvrir en boutique ou à commander sur WhatsApp.">
+  <title>La Boutique Bio Santé — Le bien-être au naturel à Abidjan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="announcement-bar" role="region" aria-label="Message de bienvenue">
+    <div class="announcement-track">
+      <div class="announcement-group"><span class="announcement-message">Bienvenue à La Boutique Bio Santé</span></div>
+      <div class="announcement-group" aria-hidden="true"><span class="announcement-message">Bienvenue à La Boutique Bio Santé</span></div>
+    </div>
+  </div>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#accueil" aria-label="La Boutique Bio Santé, accueil">
+        <img src="assets/images/logo.jpeg" alt="Logo La Boutique Bio Santé">
+        <span><strong>La Boutique</strong><small>BIO SANTÉ</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html#accueil">Accueil</a>
+        <a href="index.html#produits">Nos produits</a>
+        <a href="index.html#categories">Catégories</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-button" type="button" id="cart-open" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.1a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <a class="nav-whatsapp" href="https://wa.me/22559157591" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero home-hero" id="accueil">
+      <div class="hero-decoration leaf-one"></div>
+      <div class="hero-decoration leaf-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow hero-eyebrow"><i aria-hidden="true"></i> Votre parenthèse bien-être à Abidjan</span>
+          <h1>Prenez soin de votre santé <em>naturellement</em></h1>
+          <p>Des essentiels naturels, des conseils de proximité et une équipe à votre écoute. Prenez le temps de choisir ce qui vous fait du bien.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#produits">Découvrir nos produits</a>
+            <a class="button button-outline" href="https://wa.me/22559157591" target="_blank" rel="noopener">Commander maintenant</a>
+          </div>
+          <div class="hero-trust">
+            <span><b>À Angré</b><small>Au cœur d’Abidjan</small></span>
+            <span><b>À votre écoute</b><small>Conseils sur WhatsApp</small></span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap" id="hero-slider" role="region" aria-label="Galerie d’images de la boutique" aria-roledescription="carrousel">
+            <div class="hero-slides" aria-live="polite">
+              <img class="hero-slide is-active" src="assets/images/imghero.jpeg" alt="Sélection de produits naturels et de bien-être" fetchpriority="high">
+              <img class="hero-slide" src="assets/images/imghero1.jpeg" alt="Produits de soin et de bien-être de la boutique" loading="lazy">
+              <img class="hero-slide" src="assets/images/imghero2.jpeg" alt="Univers naturel et produits proposés en boutique" loading="lazy">
+            </div>
+            <div class="hero-slider-controls">
+              <button class="hero-slider-arrow" type="button" data-slide-step="-1" aria-label="Image précédente">‹</button>
+              <div class="hero-slider-dots" aria-label="Choisir une image">
+                <button class="hero-slider-dot is-active" type="button" data-slide-to="0" aria-label="Afficher l’image 1 sur 3" aria-current="true"></button>
+                <button class="hero-slider-dot" type="button" data-slide-to="1" aria-label="Afficher l’image 2 sur 3"></button>
+                <button class="hero-slider-dot" type="button" data-slide-to="2" aria-label="Afficher l’image 3 sur 3"></button>
+              </div>
+              <button class="hero-slider-arrow" type="button" data-slide-step="1" aria-label="Image suivante">›</button>
+            </div>
+          </div>
+          <div class="hero-card floating-card">
+            <span class="hero-card-icon">✦</span>
+            <div><strong>Le bien-être, chaque jour</strong><small>La nature au cœur de votre routine</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bio-cross-banner" role="img" aria-label="Ici c'est Bio">
+      <div class="bio-ribbon bio-ribbon-horizontal" aria-hidden="true">
+        <div class="bio-ribbon-track bio-ribbon-track-horizontal">
+          <div class="bio-ribbon-group">
+            <span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span>
+          </div>
+          <div class="bio-ribbon-group">
+            <span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span><span>Ici c'est Bio <i>✦</i></span>
+          </div>
+        </div>
+      </div>
+      <div class="bio-ribbon bio-ribbon-vertical" aria-hidden="true">
+        <div class="bio-ribbon-track bio-ribbon-track-vertical">
+          <div class="bio-ribbon-group">
+            <span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span>
+          </div>
+          <div class="bio-ribbon-group">
+            <span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span><span>Ici c'est Bio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="categories section" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Explorer</span>
+          <h2>Explorez notre univers</h2>
+          <p>Des soins aux essentiels bien-être, trouvez votre prochaine découverte.</p>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="products section" id="produits">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Notre sélection</span>
+          <h2>Les essentiels du moment</h2>
+          <p>Une sélection à parcourir et à choisir selon vos envies.</p>
+        </div>
+        <div class="shop-toolbar reveal">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <span class="sr-only">Rechercher un produit</span>
+            <input id="product-search" type="search" placeholder="Rechercher un produit...">
+          </label>
+          <label class="filter-select">
+            <span class="sr-only">Filtrer par catégorie</span>
+            <select id="category-filter">
+              <option value="all">Toutes les catégories</option>
+            </select>
+          </label>
+          <label class="filter-select">
+            <span class="sr-only">Trier les produits</span>
+            <select id="price-sort">
+              <option value="default">Notre sélection</option>
+              <option value="asc">Prix croissant</option>
+              <option value="desc">Prix décroissant</option>
+            </select>
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="load-more-wrap"><button class="button button-outline" id="load-more" type="button">Voir plus de produits</button></div>
+        <p class="empty-state" id="empty-state" hidden>Aucun produit ne correspond à votre recherche.</p>
+      </div>
+    </section>
+
+    <section class="benefits section" id="apropos">
+      <div class="container benefits-grid">
+        <div class="benefits-image reveal">
+          <img src="assets/images/imghero2.jpeg" alt="Univers naturel et produits de bien-être">
+        </div>
+        <div class="benefits-copy reveal">
+          <span class="eyebrow">Pourquoi nous choisir</span>
+          <h2>Le bien-être commence près de chez vous.</h2>
+          <p>La Boutique Bio Santé est votre espace dédié aux produits naturels, à la santé et au bien-être. Située à Angré Star 98, à Abidjan, notre boutique vous permet de découvrir une sélection de produits pour accompagner votre quotidien.</p>
+          <div class="benefit-list">
+            <article><span>01</span><div><h3>Sélection attentive</h3><p>Des produits choisis pour une offre variée.</p></div></article>
+            <article><span>02</span><div><h3>Accompagnement personnalisé</h3><p>Une équipe disponible pour vous orienter.</p></div></article>
+            <article><span>03</span><div><h3>Commande rapide</h3><p>Une prise de commande directe sur WhatsApp.</p></div></article>
+            <article><span>04</span><div><h3>Proximité locale</h3><p>Une boutique physique au cœur d’Abidjan.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="longrich-section section" id="longrich-en-ligne">
+      <div class="container">
+        <div class="longrich-feature">
+          <div class="longrich-copy reveal">
+            <span class="eyebrow">La sélection Longrich</span>
+            <h2>Votre expérience d’achat en ligne, en toute simplicité.</h2>
+            <p>Découvrez au catalogue une sélection de produits Longrich proposée par La Boutique Bio Santé. Parcourez les références, consultez les prix, puis échangez avec notre équipe pour confirmer la disponibilité et les modalités de commande.</p>
+            <div class="longrich-actions">
+              <a class="button button-primary" href="#produits">Explorer le catalogue</a>
+              <a class="longrich-text-link" href="https://wa.me/22559157591?text=Bonjour%20La%20Boutique%20Bio%20Sant%C3%A9%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20les%20produits%20Longrich." target="_blank" rel="noopener">Poser une question <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="longrich-visual reveal">
+            <img src="assets/images/imghhero.jpeg" alt="Une cliente découvre le thé Longrich" loading="lazy">
+            <div class="longrich-image-shade"></div>
+            <div class="longrich-image-note"><span class="longrich-note-mark">✦</span><div><strong>Un catalogue à découvrir</strong><small>La Boutique Bio Santé · Abidjan</small></div></div>
+          </div>
+        </div>
+        <div class="longrich-steps">
+          <article class="longrich-step reveal"><span>01</span><div><h3>Parcourez la sélection</h3><p>Découvrez les produits proposés dans notre catalogue en ligne.</p></div></article>
+          <article class="longrich-step reveal"><span>02</span><div><h3>Confirmez la disponibilité</h3><p>Notre équipe vous renseigne directement sur les références.</p></div></article>
+          <article class="longrich-step reveal"><span>03</span><div><h3>Échangez sur WhatsApp</h3><p>Transmettez votre demande et convenez des modalités avec la boutique.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="eyebrow">Nous rencontrer</span>
+            <h2>Une question ? Parlons-en.</h2>
+            <div class="contact-items">
+              <div><strong>La Boutique Bio Santé</strong><span>Angré Star 98, Abidjan, Côte d’Ivoire.<br>À 50 mètres de la Gendarmerie.</span></div>
+              <div><strong>Téléphone / WhatsApp</strong><a href="tel:+22559157591">+225 59 15 75 91</a></div>
+            </div>
+            <div class="contact-actions">
+              <a class="button button-primary" href="https://wa.me/22559157591" target="_blank" rel="noopener">Nous contacter sur WhatsApp</a>
+              <a class="button button-white" href="https://www.google.com/maps/search/?api=1&query=Angré+Star+98+Abidjan+Côte+d'Ivoire" target="_blank" rel="noopener">Obtenir l’itinéraire</a>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <iframe title="Carte de localisation : Angré Star 98, Abidjan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Angr%C3%A9%20Star%2098%2C%20Abidjan%2C%20C%C3%B4te%20d%27Ivoire&z=15&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-help-section" aria-labelledby="home-help-title">
+      <div class="container">
+        <div class="home-help-card reveal">
+          <div class="home-help-copy">
+            <span class="eyebrow">À votre écoute</span>
+            <h2 id="home-help-title">Besoin d’un conseil&nbsp;?</h2>
+            <p>Pour choisir un produit ou vérifier sa disponibilité, contactez notre équipe sur WhatsApp. Vous pouvez aussi consulter les réponses aux questions fréquentes.</p>
+          </div>
+          <div class="home-help-actions">
+            <a class="button button-primary" href="https://wa.me/22559157591" target="_blank" rel="noopener">Nous écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="home-help-faq" href="faq.html">Consulter la FAQ <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-column">
+        <a class="brand brand-footer" href="#accueil">
+          <img src="assets/images/logo.jpeg" alt="">
+          <span><strong>La Boutique</strong><small>BIO SANTÉ</small></span>
+        </a>
+        <p>Votre espace dédié aux produits naturels, à la santé et au bien-être à Abidjan.</p>
+      </div>
+      <nav class="footer-column" aria-label="Navigation de pied de page">
+        <h3>Explorer</h3>
+        <a href="index.html#accueil">Accueil</a>
+        <a href="index.html#produits">Nos produits</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <nav class="footer-column" aria-label="Catégories de produits">
+        <h3>Nos univers</h3>
+        <a href="#produits" data-filter-link="Produits naturels">Produits naturels</a>
+        <a href="#produits" data-filter-link="Compléments alimentaires">Compléments alimentaires</a>
+        <a href="#produits" data-filter-link="Bien-être">Bien-être</a>
+        <a href="#produits" data-filter-link="Beauté">Beauté</a>
+        <a href="#produits" data-filter-link="Soins corporels">Soins corporels</a>
+        <a href="#produits" data-filter-link="Tisanes">Tisanes</a>
+      </nav>
+      <div class="footer-column footer-contact-column">
+        <h3>Nous joindre</h3>
+        <p class="footer-address">Angré Star 98<br>Abidjan, Côte d’Ivoire</p>
+        <a class="footer-phone" href="tel:+22559157591">+225 59 15 75 91</a>
+        <a class="footer-whatsapp" href="https://wa.me/22559157591" target="_blank" rel="noopener">Écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="copyright-year"></span> La Boutique Bio Santé. Tous droits réservés.</p>
+      <span class="footer-bottom-note">Angré, Abidjan · Côte d’Ivoire</span>
+    </div>
+  </footer>
+
+  <aside class="cart-overlay" id="cart-overlay" aria-hidden="true"></aside>
+  <aside class="cart-panel" id="cart-panel" aria-hidden="true" aria-label="Votre panier">
+    <div class="cart-header"><div><span>Votre panier</span><small id="cart-summary">0 article</small></div><button type="button" id="cart-close" aria-label="Fermer le panier">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">0 FCFA</strong></div>
+      <button class="button button-primary cart-checkout" id="cart-checkout" type="button">Commander sur WhatsApp</button>
+      <button class="cart-clear" id="cart-clear" type="button">Vider le panier</button>
+    </div>
+  </aside>
+
+  <dialog class="product-modal" id="product-modal">
+    <button class="modal-close" type="button" id="modal-close" aria-label="Fermer">×</button>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
