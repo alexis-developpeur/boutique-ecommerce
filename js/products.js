@@ -564,7 +564,6 @@ const products = [
     features: ["300 ml / 10,5 FL.OZ.", "Protéine EMP & extraits de menthe poivrée", "Action nettoyante et anti-pelliculaire 2-en-1"],
     stock: null
   },
-
   {
     id: 42,
     name: "Rejuvenating Body Lotion Longrich, lait corporel rajeunissant",
