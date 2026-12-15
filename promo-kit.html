@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174d38">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <meta name="description" content="Découvrez les promotions et kits Longrich proposés par Bio Nature à Abidjan.">
+  <title>Promo kit | Bio Nature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="page-promo">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="announcement-bar" role="region" aria-label="Message de bienvenue">
+    <div class="announcement-track">
+      <div class="announcement-group"><span class="announcement-message">Bienvenue chez Bio Nature</span></div>
+      <div class="announcement-group" aria-hidden="true"><span class="announcement-message">Bienvenue chez Bio Nature</span></div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Bio Nature, accueil">
+        <img src="assets/images/logo.jpeg" alt="">
+        <span><strong>Bio</strong><small>NATURE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="index.html#produits">Nos produits</a><a href="promo-kit.html" aria-current="page">Promo kit</a><a href="index.html#categories">Catégories</a><a href="a-propos.html">À propos</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions"><a class="nav-whatsapp" href="https://wa.me/22559157591" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero promo-hero">
+      <div class="container page-hero-content">
+        <nav class="breadcrumbs" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Promo kit</span></nav>
+        <span class="eyebrow">Offres et sélections</span>
+        <h1>Promo kit</h1>
+        <p>Retrouvez ici les promotions et kits Longrich visibles dans notre catalogue, puis contactez Bio Nature pour passer commande.</p>
+      </div>
+    </section>
+
+    <section class="page-section promo-products-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">À découvrir</span>
+          <h2>Nos offres du moment</h2>
+          <p id="promo-product-count">Promotions et kits proposés par Bio Nature.</p>
+        </div>
+        <div class="product-grid promo-product-grid" id="promo-product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-column">
+        <a class="brand brand-footer" href="index.html"><img src="assets/images/logo.jpeg" alt=""><span><strong>Bio</strong><small>NATURE</small></span></a>
+        <p>Votre espace dédié aux produits naturels, à la santé et au bien-être à Abidjan.</p>
+      </div>
+      <nav class="footer-column" aria-label="Navigation de pied de page">
+        <h3>Explorer</h3>
+        <a href="index.html">Accueil</a><a href="index.html#produits">Nos produits</a><a href="promo-kit.html">Promo kit</a><a href="a-propos.html">À propos</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </nav>
+      <nav class="footer-column" aria-label="Catégories de produits">
+        <h3>Nos univers</h3>
+        <a href="index.html#produits">Produits naturels</a><a href="index.html#produits">Compléments alimentaires</a><a href="index.html#produits">Bien-être</a><a href="index.html#produits">Beauté</a><a href="index.html#produits">Soins corporels</a><a href="index.html#produits">Tisanes</a>
+      </nav>
+      <div class="footer-column footer-contact-column">
+        <h3>Nous joindre</h3>
+        <p class="footer-address">Angré Star 98<br>Abidjan, Côte d’Ivoire</p>
+        <a class="footer-phone" href="tel:+22559157591">+225 59 15 75 91</a>
+        <a class="footer-whatsapp" href="https://wa.me/22559157591" target="_blank" rel="noopener">Écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>© <span data-current-year></span> Bio Nature. Tous droits réservés.</p><span class="footer-bottom-note">Angré, Abidjan · Côte d’Ivoire</span></div>
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/promo-kit.js"></script>
+</body>
+</html>

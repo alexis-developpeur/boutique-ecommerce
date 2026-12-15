@@ -29,10 +29,17 @@ function renderCategories() {
   observeRevealElements();
 }
 
+function isPromoKitProduct(product) {
+  return product.image.startsWith("promokit") ||
+    product.image === "produitkit85000.jpeg" ||
+    product.image === "produit1kit85000.jpeg";
+}
+
 function getFilteredProducts() {
   const search = productSearch.value.trim().toLowerCase();
   const category = categoryFilter.value;
   let filtered = products.filter(product =>
+    !isPromoKitProduct(product) &&
     (category === "all" || product.category === category) &&
     (product.name.toLowerCase().includes(search) || product.description.toLowerCase().includes(search))
   );
