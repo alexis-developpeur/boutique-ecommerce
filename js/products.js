@@ -516,6 +516,66 @@ const products = [
     features: ["120 capsules molles", "500 mg par capsule"],
     stock: null
   },
+  {
+    id: 38,
+    name: "Prebiotic Soy Bean Powder Longrich, poudre de soja prébiotique",
+    category: "Compléments alimentaires",
+    price: 10000,
+    oldPrice: null,
+    image: "produitprebio10000.jpeg",
+    badge: "Nouveau",
+    description: "Boîte Longrich Prebiotic Soy Bean Powder en sticks individuels (10 sticks), sans OGM, formulée pour accompagner la nutrition quotidienne et le confort digestif.",
+    features: ["10 sticks individuels", "Sans OGM (GMO Free)"],
+    stock: null
+  },
+  {
+    id: 39,
+    name: "NutriVrich Green Tea Longrich, thé vert en sachets",
+    category: "Compléments alimentaires",
+    price: 6500,
+    oldPrice: null,
+    image: "produitthe6500.jpeg",
+    badge: "Nouveau",
+    description: "Boîte de thé vert Longrich NutriVrich en sachets individuels (poids net 45 g : 3 g × 15 sachets), conçue pour accompagner le bien-être et l'équilibre digestif au quotidien.",
+    features: ["15 sachets infusettes", "3 g par sachet (45 g net)"],
+    stock: null
+  },
+  {
+    id: 40,
+    name: "Calcium / Iron / Zinc Chewable Tablets Longrich, comprimés à croquer saveur lait",
+    category: "Compléments alimentaires",
+    price: 12000,
+    oldPrice: null,
+    image: "imgcal12000.jpeg",
+    badge: "Nouveau",
+    description: "Complément alimentaire Longrich Calcium / Iron / Zinc Chewable Tablets (saveur lait) associant calcium, fer et zinc pour soutenir la solidité des os et des dents, la vitalité et les défenses immunitaires. L'étiquette indique 100 comprimés de 1000 mg.",
+    features: ["100 comprimés à croquer", "1000 mg par comprimé (saveur lait)"],
+    stock: null
+  },
+  {
+    id: 41,
+    name: "Shampooing Éclat 2 en 1 Longrich 300 ml",
+    category: "Bien-être",
+    price: 7500,
+    oldPrice: null,
+    image: "imgcl7500.jpeg",
+    badge: "Nouveau",
+    description: "Flacon Longrich Cleansing & Treatment 2 in 1 Shampoo (nettoyant et traitant anti-pelliculaire) enrichi en protéine EMP et extraits de menthe poivrée. L'étiquette indique 300 ml / 10,5 FL.OZ.",
+    features: ["300 ml / 10,5 FL.OZ.", "Protéine EMP & extraits de menthe poivrée", "Action nettoyante et anti-pelliculaire 2-en-1"],
+    stock: null
+  },
 
- 
+  {
+    id: 42,
+    name: "Rejuvenating Body Lotion Longrich, lait corporel rajeunissant",
+    category: "beaute",
+    price: 5000,
+    oldPrice: null,
+    image: "imgre5000.jpeg",
+    badge: "Nouveau",
+    description: "Flacon Longrich Rejuvenating Body Lotion (lait corporel rajeunissant) enrichi en collagène de serpent et extraits de céréales pour hydrater, adoucir et régénérer la peau. L'étiquette indique 165 ml.",
+    features: ["165 ml", "Collagène de serpent & extraits de céréales", "Hydrate et adoucit la peau"],
+    stock: null
+  },
+
 ];

@@ -260,6 +260,11 @@
     grid-template-columns: 1fr;
   }
 
+  .boutique-gallery {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+  }
+
   .benefits-image {
     height: 430px;
     padding: 0;
@@ -543,12 +548,14 @@
     height: 350px;
   }
 
-  .boutique-film {
+  .boutique-film,
+  .boutique-video {
     padding: 6px;
     border-radius: 16px;
   }
 
-  .boutique-film-screen {
+  .boutique-film-screen,
+  .boutique-video video {
     aspect-ratio: 4 / 3;
     border-radius: 11px;
   }
