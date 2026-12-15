@@ -16,8 +16,7 @@ function escapeHTML(value) {
 function renderCategories() {
   categoryGrid.innerHTML = categories.map((category, index) => `
     <article class="category-card reveal" style="--delay:${index * 70}ms">
-      <img src="assets/images/${encodeURIComponent(category.image)}" alt="${escapeHTML(category.name)}" loading="lazy">
-      <div class="category-overlay"></div>
+      <span class="category-icon" aria-hidden="true"><i class="${escapeHTML(category.icon)}"></i></span>
       <div class="category-content">
         <h3>${escapeHTML(category.name)}</h3>
         <button type="button" data-category="${escapeHTML(category.name)}" aria-label="Découvrir ${escapeHTML(category.name)}">Découvrir <span>→</span></button>
@@ -81,11 +80,6 @@ function openProductModal(id) {
   document.querySelector("#modal-content").innerHTML = `
     <div class="modal-gallery">
       <img id="modal-main-image" src="assets/images/${encodeURIComponent(product.image)}" alt="${escapeHTML(product.name)}">
-      <div class="modal-thumbnails">
-        <button class="active" type="button" data-modal-image="assets/images/${encodeURIComponent(product.image)}"><img src="assets/images/${encodeURIComponent(product.image)}" alt=""></button>
-        <button type="button" data-modal-image="assets/images/imghero1.jpeg"><img src="assets/images/imghero1.jpeg" alt=""></button>
-        <button type="button" data-modal-image="assets/images/imghero3.jpeg"><img src="assets/images/imghero3.jpeg" alt=""></button>
-      </div>
     </div>
     <div class="modal-details">
       <span class="product-category">${escapeHTML(product.category)}</span>
@@ -127,11 +121,6 @@ function bindModalEvents(product) {
     checkoutWhatsApp();
     cart.items = oldItems;
   });
-  document.querySelectorAll("[data-modal-image]").forEach(button => button.addEventListener("click", () => {
-    document.querySelector("#modal-main-image").src = button.dataset.modalImage;
-    document.querySelectorAll("[data-modal-image]").forEach(item => item.classList.remove("active"));
-    button.classList.add("active");
-  }));
 }
 
 function renderCart() {
@@ -359,7 +348,12 @@ document.querySelector("#product-modal").addEventListener("click", event => {
 });
 document.querySelector("#product-modal").addEventListener("close", () => document.body.classList.remove("modal-open"));
 
-[productSearch, categoryFilter, priceSort].forEach(control => control.addEventListener("input", () => { visibleLimit = 8; renderProducts(); }));
+productSearch.addEventListener("input", () => { visibleLimit = 8; renderProducts(); });
+categoryFilter.addEventListener("change", () => {
+  visibleLimit = categoryFilter.value === "all" ? products.length : 8;
+  renderProducts();
+});
+priceSort.addEventListener("change", () => { visibleLimit = 8; renderProducts(); });
 loadMoreButton.addEventListener("click", () => { visibleLimit += 4; renderProducts(); });
 document.querySelectorAll("[data-filter-link]").forEach(link => link.addEventListener("click", () => {
   categoryFilter.value = link.dataset.filterLink;

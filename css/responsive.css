@@ -483,10 +483,13 @@
     min-height: 205px;
   }
 
-  .category-content {
-    left: 14px;
-    right: 14px;
-    bottom: 12px;
+  .category-icon {
+    width: 66px;
+    height: 66px;
+  }
+
+  .category-icon i {
+    font-size: 26px;
   }
 
   .category-content h3 {
@@ -652,11 +655,6 @@
 
   .modal-gallery>img {
     height: 260px;
-  }
-
-  .modal-thumbnails button {
-    width: 58px;
-    height: 58px;
   }
 
   .modal-details {

@@ -16,7 +16,7 @@ function checkoutWhatsApp() {
   });
 
   const message = [
-    "Bonjour La Boutique Bio Santé !",
+    "Bonjour Bio Nature !",
     "",
     "Je souhaite passer une commande.",
     "",

@@ -124,8 +124,8 @@
     animation: rise-in .8s cubic-bezier(.2, .7, .2, 1) both;
 }
 
-.category-card.is-visible img {
-    animation: image-settle .85s cubic-bezier(.2, .7, .2, 1) both;
+.category-card.is-visible .category-icon {
+    animation: rise-in .75s cubic-bezier(.2, .7, .2, 1) both;
     animation-delay: var(--delay, 0ms);
 }
 
