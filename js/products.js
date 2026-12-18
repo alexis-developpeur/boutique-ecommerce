@@ -580,12 +580,12 @@ const products = [
     id: 43,
     name: "Vitamin C Chewable Tablet (Orange Flavour)",
     category: "Compléments alimentaires",
-    price: 5000,
+    price: 12000,
     oldPrice: null,
     image: "produitlongrich120001.jfif",
     badge: "Nouveau",
     description: "La vitamine C contribue au fonctionnement normal du système immunitaire et à la protection des cellules contre le stress oxydatif. L'étiquette indique 100 comprimés à croquer de 500 mg chacun, saveur orange.",
-    features: ["100 comprimés à croquer", "500 mg par comprimé (saveur orange)"],
+    features: ["60 comprimés à croquer", "214 mg par comprimé (saveur orange)"],
     stock: null
   },
 
