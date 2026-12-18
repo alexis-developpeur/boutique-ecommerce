@@ -206,7 +206,7 @@ const products = [
     id: 15,
     name: "Duo de gels lavants Longrich",
     category: "Soins corporels",
-    price: 4000,
+    price: 7000,
     oldPrice: null,
     image: "produitlongrich20002.jfif",
     badge: "Nouveau",
@@ -574,6 +574,18 @@ const products = [
     badge: "Nouveau",
     description: "Flacon Longrich Rejuvenating Body Lotion (lait corporel rajeunissant) enrichi en collagène de serpent et extraits de céréales pour hydrater, adoucir et régénérer la peau. L'étiquette indique 165 ml.",
     features: ["165 ml", "Collagène de serpent & extraits de céréales", "Hydrate et adoucit la peau"],
+    stock: null
+  },
+   {
+    id: 43,
+    name: "Vitamin C Chewable Tablet (Orange Flavour)",
+    category: "Compléments alimentaires",
+    price: 5000,
+    oldPrice: null,
+    image: "produitlongrich120001.jfif",
+    badge: "Nouveau",
+    description: "La vitamine C contribue au fonctionnement normal du système immunitaire et à la protection des cellules contre le stress oxydatif. L'étiquette indique 100 comprimés à croquer de 500 mg chacun, saveur orange.",
+    features: ["100 comprimés à croquer", "500 mg par comprimé (saveur orange)"],
     stock: null
   },
 
