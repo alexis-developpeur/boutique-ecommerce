@@ -675,6 +675,41 @@
   pointer-events: none;
 }
 
+.about-videos .section-heading {
+  max-width: none;
+  text-align: center;
+}
+
+.about-videos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-video-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.about-video-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--green-dark);
+  object-fit: cover;
+}
+
+.about-video-card figcaption {
+  padding: 14px 18px;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
 .about-hero .button {
   margin-top: 24px;
 }
@@ -1272,6 +1307,10 @@
   .about-hero-grid {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  .about-videos-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .about-hero-copy h1 {
